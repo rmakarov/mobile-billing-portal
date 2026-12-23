@@ -18,3 +18,5 @@ app/build/
 # Local config
 local.properties
 *.log
+# DataStore
+*.preferences_pb
